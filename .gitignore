@@ -1,0 +1,26 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+logs/
+*.log
+
+## EF migrations compiled
+TaskManager.API/Migrations/*.Designer.cs
+
+## Node / React
+taskmanager-frontend/node_modules/
+taskmanager-frontend/dist/
+taskmanager-frontend/.env
+
+## Secrets / local overrides
+appsettings.Local.json
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+
+## OS
+.DS_Store
+Thumbs.db
